@@ -37,7 +37,7 @@
 
 תמונת ה-QR שנוצרה (מפנה לפרופיל GitHub [`ophirdori`](https://github.com/ophirdori)):
 
-![קוד QR לפרופיל GitHub ophirdori](./output/github_ophirdori.png)
+![קוד QR לפרופיל GitHub ophirdori](./github_ophirdori.png)
 
 > **מה לצלם למירו:**
 > 1. צילום מסך של `python --version` ו-`git --version` ב-Git Bash.
